@@ -1,0 +1,13 @@
+Predictor,Coef,StdErr,t,p,Significant?
+const,2.0728,0.2761,7.5076,0.0,Yes
+DailyUse_ord,0.1493,0.0592,2.5207,0.0123,Yes
+Age_ord,-0.0387,0.0724,-0.5347,0.5933,No
+Gender_Male,-0.0967,0.125,-0.7739,0.4396,No
+Status_Student,1.0767,0.1382,7.7891,0.0,Yes
+Status_Working,0.9961,0.1701,5.8564,0.0,Yes
+BodySatisfaction,-0.0613,0.0641,-0.9566,0.3396,No
+BodyType_overweight,-0.1692,0.1397,-1.2113,0.2268,No
+Diagnosis_bin,0.1124,0.1938,0.58,0.5624,No
+NumPlatforms,0.0072,0.0571,0.1263,0.8996,No
+Has_Instagram,-0.2379,0.2181,-1.0907,0.2763,No
+Has_TikTok,-0.2354,0.1511,-1.5586,0.1202,No

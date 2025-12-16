@@ -1,0 +1,5 @@
+LifestyleComparison,EatingConcerns,BeautyInternalization,OverloadBurnout
+1.0,0.563,0.621,0.361
+0.563,1.0,0.639,0.202
+0.621,0.639,1.0,0.301
+0.361,0.202,0.301,1.0

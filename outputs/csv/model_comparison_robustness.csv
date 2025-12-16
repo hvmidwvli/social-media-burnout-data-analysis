@@ -1,0 +1,4 @@
+Model,R_squared,Adj_R_squared
+IVs Only,0.143,0.134
+Controls Only,0.048,0.014
+Full Model,0.172,0.133
